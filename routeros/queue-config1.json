@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "enabled": true,
+  "queues": [
+	{
+      "name": "local_lan_tv_download",
+      "mode": "auto",
+      "default": "enable",
+      "schedule": [
+        {
+          "days": [1, 2, 3, 4, 5],
+          "start": "06:45",
+          "end": "07:14",
+          "action": "disable"
+        },
+        {
+          "days": [1, 2, 3, 4, 5],
+          "start": "15:40",
+          "end": "16:10",
+          "action": "disable"
+        },
+        {
+          "days": [6,7],
+          "start": "09:00",
+          "end": "10:00",
+          "action": "disable"
+        },
+		{
+          "days": [6,7],
+          "start": "14:00",
+          "end": "16:00",
+          "action": "disable"
+        }
+      ]
+    },
+    {
+      "name": "queuetest1",
+      "mode": "auto",
+      "default": "disable",
+      "schedule": [
+        {
+          "days": [1, 2, 3, 4, 5],
+          "start": "08:00",
+          "end": "12:00",
+          "action": "enable"
+        },
+        {
+          "days": [1, 2, 3, 4, 5],
+          "start": "13:00",
+          "end": "18:00",
+          "action": "enable"
+        },
+        {
+          "days": [6,7],
+          "start": "08:00",
+          "end": "10:00",
+          "action": "enable"
+        },
+        {
+          "days": [6,7],
+          "start": "14:00",
+          "end": "16:00",
+          "action": "enable"
+        }
+      ]
+    },
+    {
+      "name": "queue-not-exist",
+      "mode": "auto",
+      "default": "disable",
+      "schedule": []
+    }
+  ]
+}
